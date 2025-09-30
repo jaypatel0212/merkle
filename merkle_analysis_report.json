@@ -1,0 +1,665 @@
+{
+  "Sushi Campaigns": {
+    "name": "Sushi Campaigns",
+    "rows": 68,
+    "columns": 9,
+    "headers": [
+      "Campaign ID",
+      "Creator",
+      "Reward Token",
+      "Amount",
+      "Start Date",
+      "End Date",
+      "Total Claimed Amount",
+      "Total Unclaimed Amount",
+      "D=G+H"
+    ],
+    "sample_data": [
+      [
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481",
+        "0x4bb4c1B0745ef7B4642fEECcd0740deC417ca0a0",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "10117.1000",
+        "28-08-2024",
+        "04-09-2024",
+        "10007.53",
+        "109.5714",
+        "10117.1014"
+      ],
+      [
+        "0x095ee9f20462a02c23d0095b15284eae2a2214ed59c287955f61fb4d2bfff5ec",
+        "0x4bb4c1B0745ef7B4642fEECcd0740deC417ca0a0",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "2093.2600",
+        "28-08-2024",
+        "04-09-2024",
+        "1980.992",
+        "112.2687",
+        "2093.2607"
+      ],
+      [
+        "0xdb12645f42f1018747b6005f1870c63c4d871ffbc724b94759157dfc492686e5",
+        "0x4bb4c1B0745ef7B4642fEECcd0740deC417ca0a0",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "6977.2100",
+        "22-08-2024",
+        "29-08-2024",
+        "5846.462",
+        "1130.748",
+        "6977.21"
+      ],
+      [
+        "0x79212ee74207c7e7767be68484d222b96679996c0ce3e86ec172893c00d13b65",
+        "0x4bb4c1B0745ef7B4642fEECcd0740deC417ca0a0",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "59310.6500",
+        "22-08-2024",
+        "29-08-2024",
+        "55828.17",
+        "3482.486",
+        "59310.656"
+      ],
+      [
+        "0xb56f36f78d8a4b7d00f4dfb75f0b898b68a9d4c2c05c1e740f2f24bc8c9af98c",
+        "0x4bb4c1B0745ef7B4642fEECcd0740deC417ca0a0",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1873.0700",
+        "28-08-2024",
+        "04-09-2024",
+        "1784.732",
+        "88.3378",
+        "1873.0698"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1075450173"
+  },
+  "Sushi Claimed Data": {
+    "name": "Sushi Claimed Data",
+    "rows": 4229,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Claimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0xa02f65c8E2e3d8539c25BDc8285f663bF2229a5D",
+        "123.7405",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0x4Dc9Ba2d507C674b99f367AB7F1BA6C8265455a0",
+        "1819.0695",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0x36f5e448c9cF0032551E58919cF4EAbeFCD742c1",
+        "7.1797",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0x9BdDF5558a6a2AdF9B38F0Af3cfeC80F0C603cC5",
+        "7.6254",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0x57D539ad75e1AE12ece5a405d898916a6Fb68fAa",
+        "13.1961",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1954403615"
+  },
+  "Sushi Unclaimed Data": {
+    "name": "Sushi Unclaimed Data",
+    "rows": 5506,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Unclaimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x6fDDfA63C80e222F8237D03D80D8B44Fe882f508",
+        "0.0194",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0xC9f47d5E5D2361E14133C4038888eE8D547bd6EC",
+        "0",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0xa02f65c8E2e3d8539c25BDc8285f663bF2229a5D",
+        "0",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0xA7356Af46c3169310e34D7F1c4DBBf3cb92A0c7e",
+        "0",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ],
+      [
+        "0xc9C414586EAADa69b5860D35fdDF249B7eB42109",
+        "0",
+        "0x1621de7b55883cc374f07c77a7134605557c2c334f59bb490834755a67532481"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1001828344"
+  },
+  "Steer Campaigns": {
+    "name": "Steer Campaigns",
+    "rows": 143,
+    "columns": 9,
+    "headers": [
+      "Campaign ID",
+      "Creator",
+      "Reward Token",
+      "Amount",
+      "Start Date",
+      "End Date",
+      "Total Claimed Amount",
+      "Total Unclaimed Amount",
+      "D=G+H"
+    ],
+    "sample_data": [
+      [
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4",
+        "0x3E15E78109525444F7c521bA34c623A96cA38653",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1309.5000",
+        "14-08-2024",
+        "28-08-2024",
+        "1209.159",
+        "100.342",
+        "1309.501"
+      ],
+      [
+        "0xfe8fe1caf8f1cbae00b4a150388d48ad44ffa0b4708ecc56105a4db4fd10d865",
+        "0x3E15E78109525444F7c521bA34c623A96cA38653",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1164.0000",
+        "31-07-2024",
+        "07-08-2024",
+        "1108.492",
+        "55.5078",
+        "1163.9998"
+      ],
+      [
+        "0x2603215d49dedc15b203cd74d331ceacf870977d7f5d6581d27fb5071b9c84d9",
+        "0x3E15E78109525444F7c521bA34c623A96cA38653",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1649.0000",
+        "29-06-2024",
+        "05-07-2024",
+        "1362.282",
+        "286.7187",
+        "1649.0007"
+      ],
+      [
+        "0xc51fa1dd341ba8396659e1e6c3e5ca85465690ef431d6b2a3cd4b2f30a4fe0db",
+        "0x3E15E78109525444F7c521bA34c623A96cA38653",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1697.5000",
+        "04-07-2024",
+        "11-07-2024",
+        "1695.179",
+        "2.3214",
+        "1697.5004"
+      ],
+      [
+        "0x880104eaa4b5dd37943ea1525231185df6c1c26e6cc51def69676ae1864437c8",
+        "0x3E15E78109525444F7c521bA34c623A96cA38653",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "1358.0000",
+        "20-07-2024",
+        "27-07-2024",
+        "1354.921",
+        "3.079",
+        "1358"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1428363006"
+  },
+  "Steer Claimed Data": {
+    "name": "Steer Claimed Data",
+    "rows": 3800,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Claimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x43A088F1E38cC8e872C731bAc9E10F98231efCAd",
+        "3.1205",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0xbAE62c77d60200f3c4E5e8311a494Ca17e8C68F9",
+        "2.6485",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x1c2A0fFcA061f92bDBB006Cf8Ad6E33754934b4B",
+        "8.712",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x57E15754dfd25fa5B59E41D7A2d16176bF8B06F0",
+        "0.2718",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x51dAAFAf1c5B34BA039b6334fc591d9DC84eec0A",
+        "319.3579",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=218387347"
+  },
+  "Steer Unclaimed Data": {
+    "name": "Steer Unclaimed Data",
+    "rows": 5341,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Unclaimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x8d14Af59596B7651851bC587343b2401F6e520E2",
+        "0.0005",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x01E5d631ba707a029C8A1555bDAc4805d7853E21",
+        "0",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x5679D808F2734F8B09f26F4Cb0a7FB0439dbeBfb",
+        "0",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x74301503A86141209d6B75D427195bfC84E97356",
+        "0.0049",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ],
+      [
+        "0x26C64A962a13af798Dc9BFD3D51e972AB9727bb5",
+        "94.8508",
+        "0xbf714f5234d53ee8652284ca7b657310967c0466fb71d5c8c31779b449adc4f4"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1022911643"
+  },
+  "IndexCoop Campaigns": {
+    "name": "IndexCoop Campaigns",
+    "rows": 12,
+    "columns": 9,
+    "headers": [
+      "Campaign ID",
+      "Creator",
+      "Reward Token",
+      "Amount",
+      "Start Date",
+      "End Date",
+      "Total Claimed Amount",
+      "Total Unclaimed Amount",
+      "D=G+H"
+    ],
+    "sample_data": [
+      [
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b",
+        "0xBd6b8EEc7b940DBE196Fe3Bac7B51E63435c8Ae9",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "6111.0000",
+        "23-07-2024",
+        "03-09-2024",
+        "6110.567",
+        "0.4329",
+        "6110.9999"
+      ],
+      [
+        "0xfad5ecf70f6ca7ea6acd32674e5646853ba08cc4a8c9413c0dadc3742d536dce",
+        "0xBd6b8EEc7b940DBE196Fe3Bac7B51E63435c8Ae9",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "10185.0000",
+        "23-07-2024",
+        "03-09-2024",
+        "5485.055",
+        "4699.945",
+        "10185"
+      ],
+      [
+        "0x2bf859d101ea21df9956b6e2f890873885213e1fd8765a9528500a64543a1b4f",
+        "0xBd6b8EEc7b940DBE196Fe3Bac7B51E63435c8Ae9",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "10185.0000",
+        "23-07-2024",
+        "03-09-2024",
+        "8510.486",
+        "1674.514",
+        "10185"
+      ],
+      [
+        "0x1c0d6662c4ae8cf5bb34dd6d94ea7a9ed0c1a379e2af08825c63dce512aad4a3",
+        "0xBd6b8EEc7b940DBE196Fe3Bac7B51E63435c8Ae9",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "4074.0000",
+        "23-07-2024",
+        "03-09-2024",
+        "3013.538",
+        "1060.462",
+        "4074"
+      ],
+      [
+        "0xcac567dcaf503022603300299cecdc72460002dd55ed699cfbbe9811f852425b",
+        "0xBd6b8EEc7b940DBE196Fe3Bac7B51E63435c8Ae9",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "10185.0000",
+        "23-07-2024",
+        "03-09-2024",
+        "4895.88",
+        "5289.12",
+        "10185"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=567457805"
+  },
+  "IndexCoop Claimed Data": {
+    "name": "IndexCoop Claimed Data",
+    "rows": 309,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Claimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0xD41908f92e29387bABc3861d76B9504d7F18bF4E",
+        "5069.463",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0x13cf222f836693B1406725FffC147294A06Dd2b2",
+        "497.0655",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0x6b7D92B8468B6c0B7a945368A24107AFaD74A915",
+        "10.0785",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0x3350bef226F7BdCA874C5561320aB7EF9DC89E70",
+        "0",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0xDAF273D37A0B4d81817E3e465D6710fd50efc6F6",
+        "533.9601",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=647805651"
+  },
+  "IndexCoop Unclaimed Data": {
+    "name": "IndexCoop Unclaimed Data",
+    "rows": 550,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Unclaimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x13cf222f836693B1406725FffC147294A06Dd2b2",
+        "0",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0xB453Cb3b96101e597eF0CF201a92777f721849ae",
+        "0.4329",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0xDAF273D37A0B4d81817E3e465D6710fd50efc6F6",
+        "0",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0x6b7D92B8468B6c0B7a945368A24107AFaD74A915",
+        "0",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ],
+      [
+        "0x3350bef226F7BdCA874C5561320aB7EF9DC89E70",
+        "0",
+        "0x973fe3af2a917de22c7daa9d6c4d00d5f725842d17c9cccf5d119bfe5099165b"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1792145123"
+  },
+  "Contago Campaigns": {
+    "name": "Contago Campaigns",
+    "rows": 9,
+    "columns": 9,
+    "headers": [
+      "Campaign ID",
+      "Creator",
+      "Reward Token",
+      "Amount",
+      "Start Date",
+      "End Date",
+      "Total Claimed Amount",
+      "Total Unclaimed Amount",
+      "D=G+H"
+    ],
+    "sample_data": [
+      [
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f",
+        "0x672E032290CB20c72CBCaB9721cb530704C6cB12",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "87561.3173",
+        "22-07-2024",
+        "22-07-2024",
+        "81,385.08",
+        "6176.237",
+        "87,561.32"
+      ],
+      [
+        "0xbfe09a5ea6063bc12f705f5286c72812d04cc3b9bc71c1ca58b10e5fc19411e8",
+        "0x672E032290CB20c72CBCaB9721cb530704C6cB12",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "43772.7006",
+        "31-07-2024",
+        "01-08-2024",
+        "41,630.10",
+        "2142.602",
+        "43,772.70"
+      ],
+      [
+        "0xe51b4c8c030570f9165a315a9fc2f53f35999b16ff0017f0f9f7f00147b2c9eb",
+        "0x672E032290CB20c72CBCaB9721cb530704C6cB12",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "43769.8694",
+        "15-08-2024",
+        "15-08-2024",
+        "41,125.27",
+        "2644.599",
+        "43,769.87"
+      ],
+      [
+        "0x43da0c2240a8ef2b12d7b067ae4774b94eac56c98e53426e5fcf943e74d16998",
+        "0x672E032290CB20c72CBCaB9721cb530704C6cB12",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "43771.1543",
+        "03-09-2024",
+        "03-09-2024",
+        "39,120.69",
+        "4650.466",
+        "43,771.16"
+      ],
+      [
+        "0x189a80ae820f657ec66e45239bf026cab67d2ed15a1fc684bd5fea0a80dde325",
+        "0x672E032290CB20c72CBCaB9721cb530704C6cB12",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "4748.5117",
+        "03-09-2024",
+        "03-09-2024",
+        "4477.151",
+        "271.3604",
+        "4748.5114"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=2130348189"
+  },
+  "Contago Claimed Data": {
+    "name": "Contago Claimed Data",
+    "rows": 2536,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Claimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x5cdB1f53dA89c93355bE02Ba9bdd8294F47021b9",
+        "66.9869",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x89dade90E831EBef4b1a1c5ACd9FBaDD0A2DD51E",
+        "7.841",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x4D35DD2E1c7673BF08de47e1A46F3d05A9E7CeeB",
+        "71.8578",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x6FE0c1530acd0D6616ED3d1Ea6374d53ea2Fba9e",
+        "3.8322",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0xc92648b48fA4553Cf06A34AdDb2EA2Ab970b61Ba",
+        "15.53",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=158248391"
+  },
+  "Contago Unclaimed Data": {
+    "name": "Contago Unclaimed Data",
+    "rows": 4703,
+    "columns": 3,
+    "headers": [
+      "Recipient",
+      "Unclaimed Amount",
+      "Campaign ID"
+    ],
+    "sample_data": [
+      [
+        "0x63091346B1c8D7964390C3d0741993Ae382355C4",
+        "0",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x45475D7f1D18938Ca5ff232216e9179d7826aadb",
+        "0.3525",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x4F4bD77781cEeE4914B6bC16633D5437eaBCa5D3",
+        "0",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0xEA46c71C4eA67087925A3dcb81d5587Dc0754154",
+        "0",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ],
+      [
+        "0x48896A662Bb3d8F467E5D42988D353b97D8Dd539",
+        "1.5936",
+        "0x1f7909b24580a353ecb9f7849cefc0b0b546b94335e113ed2d6fa7003d8a767f"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1684526918"
+  },
+  "Lido Campaigns": {
+    "name": "Lido Campaigns",
+    "rows": 5,
+    "columns": 9,
+    "headers": [
+      "Campaign ID",
+      "Creator",
+      "Reward Token",
+      "Amount",
+      "Start Date",
+      "End Date",
+      "Total Claimed Amount",
+      "Total Unclaimed Amount",
+      "D=G+H"
+    ],
+    "sample_data": [
+      [
+        "0x13d2145766d1697afca125a7ef86ad38acdebd438306f17230b2e66992073411",
+        "0xD97221065E826167A2cFE3307972c0D42200fDB4",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "48500.0000",
+        "01-07-2024",
+        "01-08-2024",
+        "47029.5536",
+        "1470.4462",
+        "48499.9998"
+      ],
+      [
+        "0xf4a46ef5c5ea3c8ef7fb6c0e9e014758bfa0c0c842f3922b59b9fbc9b5fc15b3",
+        "0xD97221065E826167A2cFE3307972c0D42200fDB4",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "14550.0000",
+        "01-08-2024",
+        "01-09-2024",
+        "12303.3395",
+        "2246.6602",
+        "14549.9997"
+      ],
+      [
+        "0xc2ac03e1c40b5d9a69d2d39b498cf6d57ca5013117d9d995cf897e3cd2cb7ae0",
+        "0xD97221065E826167A2cFE3307972c0D42200fDB4",
+        "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "14550.0000",
+        "01-09-2024",
+        "01-10-2024",
+        "11819.0032",
+        "2730.9968",
+        "14550"
+      ],
+      [
+        "",
+        "",
+        "",
+        "77600.0000",
+        "",
+        "",
+        "71151.8963",
+        "6448.1032",
+        "77599.9995"
+      ]
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1tLwkUKwb3WHzK9Ibo3NTb_1iwR1Icz_UM2pyGUhtUX4#gid=1367587551"
+  }
+}
